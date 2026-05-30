@@ -53,9 +53,11 @@ data/
 test_data/
 datasets/
 
+# Python virtual environment (MediMax)
+MediMax/
+
 # Frontend projects
 front/
-frontend/
 
 # Exception: Allow sankalp/front directory
 !sankalp/front/
